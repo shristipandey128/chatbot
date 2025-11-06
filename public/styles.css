@@ -1,0 +1,20 @@
+:root { font-family: system-ui, Arial; }
+body { margin:0; background:#0f1724; color:#e6eef8; }
+.container { padding:20px; }
+.topbar { padding:12px 20px; background:#071029; }
+.prompts { display:flex; flex-direction:column; gap:10px; }
+.prompt { padding:12px; border-radius:8px; border:none; background:#122033; color:inherit; cursor:pointer; }
+
+
+/* Chat widget */
+.fab { position:fixed; right:20px; bottom:20px; width:56px; height:56px; border-radius:28px; border:none; font-size:24px; }
+#chatWidget { position:fixed; right:20px; bottom:86px; width:320px; max-height:60vh; background:#071124; border-radius:12px; box-shadow:0 8px 24px rgba(0,0,0,0.6); display:flex; flex-direction:column; overflow:hidden; }
+#chatWidget.closed { transform:translateY(12px); display:none; }
+.widgetHeader { padding:10px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid rgba(255,255,255,0.03); }
+.messages { padding:12px; overflow:auto; flex:1; }
+.msg { margin-bottom:8px; padding:8px 10px; border-radius:8px; }
+.msg.user { background:#10324a; align-self:flex-end; }
+.msg.bot { background:#0b1b2a; align-self:flex-start; }
+.composer { display:flex; gap:8px; padding:10px; border-top:1px solid rgba(255,255,255,0.03); }
+.composer input { flex:1; padding:8px; border-radius:8px; border:none; }
+.composer button { padding:8px 12px; border-radius:8px; }
